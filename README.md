@@ -15,6 +15,7 @@ Desarrollador de software. Construyo aplicaciones web y móviles, automatizo cos
 | --- | --- | --- |
 | [**space-sons**](https://github.com/Jhonmavisoy/space-sons) | Juego 3D espacial que corre directo en el navegador. | Three.js · WebGL |
 | [**merge-and-defend**](https://github.com/Jhonmavisoy/merge-and-defend) | Juego móvil de defensa tipo idle con oleadas de enemigos y mejoras de armas. | Flutter · Flame |
+| [**Juego-Salome**](https://github.com/Jhonmavisoy/Juego-Salome) | Museo Lumière: recorrido en 3D con acceso por QR, comentarios y panel de administración. | React · Three.js · Firebase |
 | [**ruleta-virtual**](https://github.com/Jhonmavisoy/ruleta-virtual) | Ruleta interactiva para sorteos y dinámicas. | JavaScript |
 
 ## 🌐 Web y aplicaciones
