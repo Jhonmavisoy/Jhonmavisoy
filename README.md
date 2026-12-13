@@ -1,37 +1,60 @@
 # Hola, soy Jhon Mavisoy 👋
 
-Desarrollador de software. Me gusta construir aplicaciones web y móviles, automatizar cosas con Python y trastear con hardware y Arduino.
+Desarrollador de software. Construyo aplicaciones web y móviles, automatizo cosas con Python y trabajo con Arduino y hardware.
 
-- 🔭 Actualmente trabajando en apps de seguridad comunitaria y herramientas de audio con IA.
+- 🔭 Ahora trabajo en apps de seguridad comunitaria y herramientas de audio con IA.
 - 🌱 Aprendiendo arquitectura de software, Flutter y visión por computador.
 - 💬 Pregúntame sobre JavaScript, Python, Flutter o Arduino.
-- 📫 Cómo contactarme: [jhonmavisoy12@gmail.com](mailto:jhonmavisoy12@gmail.com)
+- 📫 Contacto: [jhonmavisoy12@gmail.com](mailto:jhonmavisoy12@gmail.com)
 
 ---
 
-## 🚀 Proyectos destacados
+## 🎮 Juegos
 
 | Proyecto | Qué es | Stack |
 | --- | --- | --- |
-| [**rea-ai-studio**](https://github.com/Jhonmavisoy/rea-ai-studio) | Estudio de audio con síntesis y procesamiento en el navegador, accesible (WCAG 2.2 AA) y listo para desplegar con Docker. | JavaScript · Docker |
-| [**space-sons**](https://github.com/Jhonmavisoy/space-sons) | Juego 3D espacial que corre directo en el navegador. | JavaScript · Three.js |
-| [**merge-and-defend**](https://github.com/Jhonmavisoy/merge-and-defend) | Juego móvil de defensa tipo idle con oleadas de enemigos y mejoras de armas. | Dart · Flutter · Flame |
-| [**logica-difusa**](https://github.com/Jhonmavisoy/logica-difusa) | Implementación de conjuntos difusos trapezoidales y gaussianos con interfaz interactiva. | Python · Streamlit · Matplotlib |
-| [**seguidor-linea-arduino**](https://github.com/Jhonmavisoy/seguidor-linea-arduino) | Robot seguidor de línea con Arduino UNO, tres sensores infrarrojos y puente H. | C++ · Arduino |
+| [**space-sons**](https://github.com/Jhonmavisoy/space-sons) | Juego 3D espacial que corre directo en el navegador. | Three.js · WebGL |
+| [**merge-and-defend**](https://github.com/Jhonmavisoy/merge-and-defend) | Juego móvil de defensa tipo idle con oleadas de enemigos y mejoras de armas. | Flutter · Flame |
+| [**ruleta-virtual**](https://github.com/Jhonmavisoy/ruleta-virtual) | Ruleta interactiva para sorteos y dinámicas. | JavaScript |
 
-## 📦 Más proyectos
+## 🌐 Web y aplicaciones
 
-| Proyecto | Descripción | Stack |
+| Proyecto | Qué es | Stack |
 | --- | --- | --- |
-| [**SafeZone-V2**](https://github.com/Jhonmavisoy/SafeZone-V2) | App de alerta comunitaria con escaneo de objetos y eventos sobre el mapa. | Dart · Flutter |
-| [**SafeZoneV3**](https://github.com/Jhonmavisoy/SafeZoneV3) | Tercera iteración de SafeZone, alertas de seguridad en tiempo real. | JavaScript |
-| [**SafeZone**](https://github.com/Jhonmavisoy/SafeZone) | App móvil para alertas de seguridad. | Flutter |
+| [**rea-ai-studio**](https://github.com/Jhonmavisoy/rea-ai-studio) | Estudio de audio con síntesis y procesamiento en el navegador, accesible (WCAG 2.2 AA) y listo para Docker. | JavaScript · Docker |
+| [**english-in-a-box**](https://github.com/Jhonmavisoy/english-in-a-box) | Dashboard de una sola página para organizar el aprendizaje de inglés por semanas. | HTML · CSS · JS |
 | [**siesc-quinoa-carchi**](https://github.com/Jhonmavisoy/siesc-quinoa-carchi) | Sistema de información para el cultivo de quinua en Carchi. | JavaScript |
-| [**ruleta-virtual**](https://github.com/Jhonmavisoy/ruleta-virtual) | Ruleta virtual interactiva para sorteos. | JavaScript |
+| [**Organigrama**](https://github.com/Jhonmavisoy/Organigrama) | Organigrama interactivo de una organización. | HTML · JavaScript |
+
+## 🤖 IA, datos y automatización
+
+| Proyecto | Qué es | Stack |
+| --- | --- | --- |
+| [**logica-difusa**](https://github.com/Jhonmavisoy/logica-difusa) | Conjuntos difusos trapezoidales y gaussianos con interfaz interactiva y gráficas. | Python · Streamlit |
+| [**frutinovelas-ia**](https://github.com/Jhonmavisoy/frutinovelas-ia) | Pipeline que genera capítulos verticales: guion, voces sintéticas, imágenes y montaje. | Python · MoviePy |
 | [**Calculadora-Descuento**](https://github.com/Jhonmavisoy/Calculadora-Descuento) | Calculadora de descuentos por consola. | Python |
-| [**Organigrama**](https://github.com/Jhonmavisoy/Organigrama) | Organigrama interactivo de una organización. | HTML |
+
+## 🔧 Hardware y robótica
+
+| Proyecto | Qué es | Stack |
+| --- | --- | --- |
+| [**seguidor-linea-arduino**](https://github.com/Jhonmavisoy/seguidor-linea-arduino) | Robot seguidor de línea con tres sensores infrarrojos y puente H, más guía de conexiones y diagnóstico. | Arduino · C++ |
+| [**robot-obstaculos-arduino**](https://github.com/Jhonmavisoy/robot-obstaculos-arduino) | Robot que mide con ultrasonido, escanea con servo y esquiva obstáculos. | Arduino · C++ |
+
+## 📱 Apps móviles
+
+| Proyecto | Qué es | Stack |
+| --- | --- | --- |
+| [**SafeZone-V2**](https://github.com/Jhonmavisoy/SafeZone-V2) | Alerta comunitaria con escaneo de objetos y eventos sobre el mapa. | Flutter · Dart |
+| [**SafeZoneV3**](https://github.com/Jhonmavisoy/SafeZoneV3) | Alertas de seguridad comunitaria en tiempo real. | JavaScript |
+| [**SafeZone**](https://github.com/Jhonmavisoy/SafeZone) | Primera versión de la app de alertas de seguridad. | Flutter |
+
+## 🎓 Prácticas y trabajos de la carrera
+
+| Proyecto | Qué es | Stack |
+| --- | --- | --- |
 | [**Grupo-7**](https://github.com/Jhonmavisoy/Grupo-7) | Trabajo colaborativo del Grupo 7. | — |
-| [**csc**](https://github.com/Jhonmavisoy/csc) | Ejercicios y prácticas de la materia. | — |
+| [**csc**](https://github.com/Jhonmavisoy/csc) | Ejercicios y prácticas de la carrera. | — |
 
 ---
 
